@@ -266,7 +266,10 @@ sources it from `../../pytincture` so the demos run against the local v1.0.0 che
 
 ## Versioning, CI and releasing (added 2026-10-07)
 
-**Version:** `0.3.1` (2026-11-12): ModalWindow and prompts stay open on a
+**Version:** `0.3.2` (2026-12-09): uploads pick files with the `<input type=file>`
+picker, not `showOpenFilePicker`, whose blocklist refused everything under
+`/var/home` on Fedora Atomic (#86).
+`0.3.1` (2026-11-12): ModalWindow and prompts stay open on a
 backdrop click (`close_on_backdrop`, #84) and the MIT licence text (#83).
 `0.3.0` (2026-11-10): the Foundations cleanup (#77-#80), the
 Terminal's OSC 52 copy (#76) and the ThemeEditor with the accent/status/radius
